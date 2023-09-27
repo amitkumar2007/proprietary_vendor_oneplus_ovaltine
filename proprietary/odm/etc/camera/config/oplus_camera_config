@@ -1464,17 +1464,10 @@
 },
 
 {
-  "VendorTag": "com.oplus.feature.qr.code.scanner.support",
-  "Type": "Byte",
+  "VendorTag": "com.oplus.binaural.recording.version",
+  "Type": "Float",
   "Count": "1",
-  "Value": "1"
-},
-
-{
-  "VendorTag": "com.hdr.upgrade.bubble.tips.support",
-  "Type": "Byte",
-  "Count": "1",
-  "Value": "1"
+  "Value": "2.0"
 }
 
 ]
