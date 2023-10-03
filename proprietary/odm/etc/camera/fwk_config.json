@@ -500,5 +500,9 @@
             "864x480",
             "804x360"
         ]
+    },
+    "com.tencent.mtt":{
+        "previewSizeForAPI1Width": 1920,
+        "previewSizeForAPI1Height": 1080
     }
 }
