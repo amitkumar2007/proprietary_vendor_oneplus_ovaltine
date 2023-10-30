@@ -1,5 +1,39 @@
 {
     "default": {
+        "orms_need_observe_third_package_list": [
+            "com.tencent.mm",
+            "com.tencent.mobileqq",
+            "com.ss.android.ugc.aweme",
+            "com.smile.gifmaker",
+            "com.meitu.meiyancamera",
+            "com.gorgeous.lite",
+            "com.mt.mtxx.mtxx",
+            "com.kwai.m2u",
+            "com.campmobile.snowcamera",
+            "com.lemon.faceu",
+            "com.kwai.videoeditor",
+            "com.lemon.lv"
+        ],
+        "orms_need_observe_third_activity_list": [
+            "com.tencent.mm.plugin.voip.ui.VideoActivity",
+            "com.tencent.av.ui.AVActivity"
+        ],
+        "need_observe_third_activity_list": [
+            "com.ss.android.ugc.aweme.shortvideo.ui.VideoRecordNewActivity",
+            "com.yxcorp.gifshow.camera.record.CameraActivity",
+            "com.meitu.myxj.selfie.merge.activity.SelfieCameraActivity",
+            "com.light.beauty.mainpage.MainActivity",
+            "com.mt.mtxx.camera.view.CameraActivity",
+            "com.kwai.m2u.main.CameraActivity",
+            "com.linecorp.b612.android.activity.ActivityCamera",
+            "com.lemon.faceu.business.mainpage.MainActivity",
+            "com.kwai.videoeditor.activity.StartCreateActivity",
+            "com.vega.recorder.LvRecordActivity"
+        ],
+        "need_observe_oplus_float_window_show_package": [
+            "com.tencent.mm",
+            "com.tencent.mobileqq"
+        ],
         "feature_motor_enable": false,
         "feature_aps_enable": true,
         "feature_auth_enable": true,
@@ -13,6 +47,8 @@
         "feature_flash_enable": true,
         "feature_fps_enable": true,
         "feature_rio_enable": true,
+        "feature_multicamera_enable": true,
+        "its_fd_enable": false,
         "up_motor_in_configure": [
             "com.eric.soft",
             "com.tencent.mobileqq",
@@ -245,6 +281,9 @@
             "2592x1196",
             "2560x1920"
         ],
+        "limitSizeListForCtsPhysical": [
+        4096, 3072
+        ],
         "limitSizeListForCts": [
             4096, 3072,
             4000, 3008,
@@ -259,6 +298,8 @@
             2304, 1728,
             2304, 1036,
             2160, 1080,
+            2772, 1240,
+            1920, 1440,
             1920, 1080,
             1600, 1200,
             1440, 1080,
@@ -489,7 +530,6 @@
             "2304x1728",
             "2304x1296",
             "2304x1036",
-            "1920x1440",
             "1920x864",
             "1920x860",
             "1608x720",
@@ -499,7 +539,9 @@
             "1204x768",
             "864x480",
             "804x360"
-        ]
+        ],
+        "limit_exposure_time_parameter":true,
+        "limit_physical_multi_resolution_size":true
     },
     "com.tencent.mtt":{
         "previewSizeForAPI1Width": 1920,

@@ -1166,7 +1166,7 @@
   "VendorTag": "com.oplus.custom.beauty.values",
   "Type": "Byte",
   "Count": "8",
-  "Value": "10,30,30,30,0,0,30,10"
+  "Value": "30,30,30,30,0,0,30,30"
 },
 
 {
@@ -1475,6 +1475,34 @@
   "Type": "Byte",
   "Count": "1",
   "Value": "1"
+},
+
+{
+  "VendorTag": "com.oplus.camera.support.activity.rotate",
+  "Type": "Byte",
+  "Count": "1",
+  "Value": "1"
+},
+
+{
+  "VendorTag": "com.oplus.feature.ai.scene.hint.show.support",
+  "Type": "Byte",
+  "Count": "1",
+  "Value": "1"
+},
+
+{
+  "VendorTag": "com.oplus.feature.face.beauty.custom.menu.refinement.support",
+  "Type": "Byte",
+  "Count": "1",
+  "Value": "0"
+},
+
+{
+  "VendorTag": "com.oplus.support.professional.mode.in.headline",
+  "Type": "Byte",
+  "Count": "1",
+  "Value": "0"
 }
 
 ]

@@ -11,7 +11,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/odm/etc/acdbdata/Audio_Parameter_Version.txt:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Audio_Parameter_Version.txt \
     vendor/oneplus/ovaltine/proprietary/odm/etc/acdbdata/FTM/acdb_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/FTM/acdb_cal.acdb \
     vendor/oneplus/ovaltine/proprietary/odm/etc/acdbdata/FTM/workspaceFileXml.qwsp:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/FTM/workspaceFileXml.qwsp \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/acdbdata/TMO/acdb_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/TMO/acdb_cal.acdb \
+    vendor/oneplus/ovaltine/proprietary/odm/etc/acdbdata/MOS/acdb_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/MOS/acdb_cal.acdb \
     vendor/oneplus/ovaltine/proprietary/odm/etc/acdbdata/acdb_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/acdb_cal.acdb \
     vendor/oneplus/ovaltine/proprietary/odm/etc/boe1024_rm692e5_cinema_eyeprotect_data.xml:$(TARGET_COPY_OUT_ODM)/etc/boe1024_rm692e5_cinema_eyeprotect_data.xml \
     vendor/oneplus/ovaltine/proprietary/odm/etc/boe1024_rm692e5_colorful_eyeprotect_data.xml:$(TARGET_COPY_OUT_ODM)/etc/boe1024_rm692e5_colorful_eyeprotect_data.xml \
@@ -833,14 +833,10 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/odm/etc/sensor/config/waipio_qrd_ak0991x.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/waipio_qrd_ak0991x.json \
     vendor/oneplus/ovaltine/proprietary/odm/etc/sensor/config/waipio_qrd_alsps.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/waipio_qrd_alsps.json \
     vendor/oneplus/ovaltine/proprietary/odm/etc/sensor/config/waipio_qrd_bmi26x.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/waipio_qrd_bmi26x.json \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/sensor/config/waipio_qrd_bmp380.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/waipio_qrd_bmp380.json \
     vendor/oneplus/ovaltine/proprietary/odm/etc/sensor/config/waipio_qrd_cct_rear.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/waipio_qrd_cct_rear.json \
     vendor/oneplus/ovaltine/proprietary/odm/etc/sensor/config/waipio_qrd_icm4x6xx.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/waipio_qrd_icm4x6xx.json \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/sensor/config/waipio_qrd_lps22hb.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/waipio_qrd_lps22hb.json \
     vendor/oneplus/ovaltine/proprietary/odm/etc/sensor/config/waipio_qrd_mmc56x3x.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/waipio_qrd_mmc56x3x.json \
     vendor/oneplus/ovaltine/proprietary/odm/etc/sensor/config/waipio_qrd_ois_system.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/waipio_qrd_ois_system.json \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/sensor/config/waipio_qrd_sx933x_0.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/waipio_qrd_sx933x_0.json \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/sensor/config/waipio_qrd_sx933x_down_0.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/waipio_qrd_sx933x_down_0.json \
     vendor/oneplus/ovaltine/proprietary/odm/etc/sensor/sensor_config.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/sensor_config.json \
     vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/bdwlan.b0a:$(TARGET_COPY_OUT_ODM)/etc/wifi/bdwlan.b0a \
     vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/bdwlan.b0c:$(TARGET_COPY_OUT_ODM)/etc/wifi/bdwlan.b0c \
@@ -860,6 +856,10 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/qca6490/bdwlang.elf:$(TARGET_COPY_OUT_ODM)/etc/wifi/qca6490/bdwlang.elf \
     vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/regdb.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/regdb.bin \
     vendor/oneplus/ovaltine/proprietary/odm/firmware/tfa98xx.cnt:$(TARGET_COPY_OUT_ODM)/firmware/tfa98xx.cnt \
+    vendor/oneplus/ovaltine/proprietary/odm/firmware/tp/21841/FW_S3910_BOE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/21841/FW_S3910_BOE.img \
+    vendor/oneplus/ovaltine/proprietary/odm/firmware/tp/21841/FW_S3910_BOE_FAE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/21841/FW_S3910_BOE_FAE.img \
+    vendor/oneplus/ovaltine/proprietary/odm/firmware/tp/21841/LIMIT_S3910_BOE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/21841/LIMIT_S3910_BOE.img \
+    vendor/oneplus/ovaltine/proprietary/odm/firmware/tp/21841/LIMIT_S3910_BOE_AGING.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/21841/LIMIT_S3910_BOE_AGING.img \
     vendor/oneplus/ovaltine/proprietary/odm/lib/rfsa/adsp/QNN_lib/libQnnHtpV69Skel.so:$(TARGET_COPY_OUT_ODM)/lib/rfsa/adsp/QNN_lib/libQnnHtpV69Skel.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib/rfsa/adsp/aiboost/libQnnHtpV69Skel.so:$(TARGET_COPY_OUT_ODM)/lib/rfsa/adsp/aiboost/libQnnHtpV69Skel.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib/rfsa/adsp/aiboost/libaiboostubwc_skel.so:$(TARGET_COPY_OUT_ODM)/lib/rfsa/adsp/aiboost/libaiboostubwc_skel.so \
@@ -868,9 +868,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/odm/lib/rfsa/adsp/libSnpeHtpV69Skel.so:$(TARGET_COPY_OUT_ODM)/lib/rfsa/adsp/libSnpeHtpV69Skel.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib/rfsa/adsp/libSuperRawPost_skel.so:$(TARGET_COPY_OUT_ODM)/lib/rfsa/adsp/libSuperRawPost_skel.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib/rfsa/adsp/libVDHexagonBlurless_v2_skel.so:$(TARGET_COPY_OUT_ODM)/lib/rfsa/adsp/libVDHexagonBlurless_v2_skel.so \
-    vendor/oneplus/ovaltine/proprietary/odm/lib/rfsa/adsp/libaiboost_skel.so:$(TARGET_COPY_OUT_ODM)/lib/rfsa/adsp/libaiboost_skel.so \
-    vendor/oneplus/ovaltine/proprietary/odm/lib/rfsa/adsp/libaiboost_skel_v65.so:$(TARGET_COPY_OUT_ODM)/lib/rfsa/adsp/libaiboost_skel_v65.so \
-    vendor/oneplus/ovaltine/proprietary/odm/lib/rfsa/adsp/libaiboost_skel_v66.so:$(TARGET_COPY_OUT_ODM)/lib/rfsa/adsp/libaiboost_skel_v66.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib/rfsa/adsp/libaisr_skel.so:$(TARGET_COPY_OUT_ODM)/lib/rfsa/adsp/libaisr_skel.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib/rfsa/adsp/libarc_gk_pt_hvx_skel.so:$(TARGET_COPY_OUT_ODM)/lib/rfsa/adsp/libarc_gk_pt_hvx_skel.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib/rfsa/adsp/libarc_htp_driver_skel.so:$(TARGET_COPY_OUT_ODM)/lib/rfsa/adsp/libarc_htp_driver_skel.so \
@@ -926,7 +923,9 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigvideo.bin \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigvideolite.bin \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/camera/revision.txt:$(TARGET_COPY_OUT_ODM)/lib64/camera/revision.txt \
+    vendor/oneplus/ovaltine/proprietary/odm/lib64/lib2DSlender.so:$(TARGET_COPY_OUT_ODM)/lib64/lib2DSlender.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libAlgoInterface.so:$(TARGET_COPY_OUT_ODM)/lib64/libAlgoInterface.so \
+    vendor/oneplus/ovaltine/proprietary/odm/lib64/libAlgoProcess.so:$(TARGET_COPY_OUT_ODM)/lib64/libAlgoProcess.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libAlgoProcess.so:$(TARGET_COPY_OUT_ODM)/lib64/libAlgoProcess.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libAncFilter.so:$(TARGET_COPY_OUT_ODM)/lib64/libAncFilter.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libAncHumBokeh.so:$(TARGET_COPY_OUT_ODM)/lib64/libAncHumBokeh.so \
@@ -942,6 +941,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libCaptureBokeh.so:$(TARGET_COPY_OUT_ODM)/lib64/libCaptureBokeh.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libDeVIS.so:$(TARGET_COPY_OUT_ODM)/lib64/libDeVIS.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libEIS.so:$(TARGET_COPY_OUT_ODM)/lib64/libEIS.so \
+    vendor/oneplus/ovaltine/proprietary/odm/lib64/libFDClite.so:$(TARGET_COPY_OUT_ODM)/lib64/libFDClite.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libFaceBeautyCap.so:$(TARGET_COPY_OUT_ODM)/lib64/libFaceBeautyCap.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libFaceBeautyJni.so:$(TARGET_COPY_OUT_ODM)/lib64/libFaceBeautyJni.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libFaceBeautyPICap.so:$(TARGET_COPY_OUT_ODM)/lib64/libFaceBeautyPICap.so \
@@ -999,6 +999,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libapsexif.so:$(TARGET_COPY_OUT_ODM)/lib64/libapsexif.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libapsjpeg.so:$(TARGET_COPY_OUT_ODM)/lib64/libapsjpeg.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libapspng.so:$(TARGET_COPY_OUT_ODM)/lib64/libapspng.so \
+    vendor/oneplus/ovaltine/proprietary/odm/lib64/libapsultrahdr.so:$(TARGET_COPY_OUT_ODM)/lib64/libapsultrahdr.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libarc_eis_custom.so:$(TARGET_COPY_OUT_ODM)/lib64/libarc_eis_custom.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libarcsoft_distortion_correction.so:$(TARGET_COPY_OUT_ODM)/lib64/libarcsoft_distortion_correction.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libarcsoft_dual_sat.so:$(TARGET_COPY_OUT_ODM)/lib64/libarcsoft_dual_sat.so \
@@ -1038,6 +1039,8 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libarcsoft_ultra_high_dynamic_range.so:$(TARGET_COPY_OUT_ODM)/lib64/libarcsoft_ultra_high_dynamic_range.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libarcsoft_videoautozoom.so:$(TARGET_COPY_OUT_ODM)/lib64/libarcsoft_videoautozoom.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libc++_shared.so:$(TARGET_COPY_OUT_ODM)/lib64/libc++_shared.so \
+    vendor/oneplus/ovaltine/proprietary/odm/lib64/libcalculator.so:$(TARGET_COPY_OUT_ODM)/lib64/libcalculator.so \
+    vendor/oneplus/ovaltine/proprietary/odm/lib64/libcalculator_htp.so:$(TARGET_COPY_OUT_ODM)/lib64/libcalculator_htp.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libcdm_metrics_protos.so:$(TARGET_COPY_OUT_ODM)/lib64/libcdm_metrics_protos.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libcdm_protos.so:$(TARGET_COPY_OUT_ODM)/lib64/libcdm_protos.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libcreatebin.so:$(TARGET_COPY_OUT_ODM)/lib64/libcreatebin.so \
@@ -1047,6 +1050,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libdualcam_optical_zoom_control.so:$(TARGET_COPY_OUT_ODM)/lib64/libdualcam_optical_zoom_control.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libdualcam_video_optical_zoom.so:$(TARGET_COPY_OUT_ODM)/lib64/libdualcam_video_optical_zoom.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libeffect_custom.so:$(TARGET_COPY_OUT_ODM)/lib64/libeffect_custom.so \
+    vendor/oneplus/ovaltine/proprietary/odm/lib64/libexif-jpeg-aps.so:$(TARGET_COPY_OUT_ODM)/lib64/libexif-jpeg-aps.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libextensionlayer.so:$(TARGET_COPY_OUT_ODM)/lib64/libextensionlayer.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libhwconfigurationutil.so:$(TARGET_COPY_OUT_ODM)/lib64/libhwconfigurationutil.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libhyperlapse.so:$(TARGET_COPY_OUT_ODM)/lib64/libhyperlapse.so \
@@ -1071,13 +1075,17 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/librmsclib1.so:$(TARGET_COPY_OUT_ODM)/lib64/librmsclib1.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/librpmbengclient.so:$(TARGET_COPY_OUT_ODM)/lib64/librpmbengclient.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libsaveshaderbin.so:$(TARGET_COPY_OUT_ODM)/lib64/libsaveshaderbin.so \
+    vendor/oneplus/ovaltine/proprietary/odm/lib64/libsharebuffer.so:$(TARGET_COPY_OUT_ODM)/lib64/libsharebuffer.so \
+    vendor/oneplus/ovaltine/proprietary/odm/lib64/libsharebuffer_impl.so:$(TARGET_COPY_OUT_ODM)/lib64/libsharebuffer_impl.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libsnpe_dsp_domains_v2.so:$(TARGET_COPY_OUT_ODM)/lib64/libsnpe_dsp_domains_v2.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libsnpe_dsp_domains_v3.so:$(TARGET_COPY_OUT_ODM)/lib64/libsnpe_dsp_domains_v3.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libsnpe_loader.so:$(TARGET_COPY_OUT_ODM)/lib64/libsnpe_loader.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libstblur_api.so:$(TARGET_COPY_OUT_ODM)/lib64/libstblur_api.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libstblur_capture_api.so:$(TARGET_COPY_OUT_ODM)/lib64/libstblur_capture_api.so \
+    vendor/oneplus/ovaltine/proprietary/odm/lib64/libstdc++.so:$(TARGET_COPY_OUT_ODM)/lib64/libstdc++.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libstface_fd_api.so:$(TARGET_COPY_OUT_ODM)/lib64/libstface_fd_api.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libstfd_mobile_api.so:$(TARGET_COPY_OUT_ODM)/lib64/libstfd_mobile_api.so \
+    vendor/oneplus/ovaltine/proprietary/odm/lib64/libthirdcapability.so:$(TARGET_COPY_OUT_ODM)/lib64/libthirdcapability.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libtriplecam_optical_zoom_control.so:$(TARGET_COPY_OUT_ODM)/lib64/libtriplecam_optical_zoom_control.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libtriplecam_video_optical_zoom.so:$(TARGET_COPY_OUT_ODM)/lib64/libtriplecam_video_optical_zoom.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/libwatermark_photo.so:$(TARGET_COPY_OUT_ODM)/lib64/libwatermark_photo.so \
@@ -1090,6 +1098,8 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/vendor.oplus.hardware.extcamera@1.0.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.extcamera@1.0.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/vendor.oplus.hardware.olc2-V1-ndk_platform.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.olc2-V1-ndk_platform.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/vendor.oplus.hardware.orms@1.0.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.orms@1.0.so \
+    vendor/oneplus/ovaltine/proprietary/odm/lib64/vendor.oplus.hardware.sendextcamcmd-V1-service-impl.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.sendextcamcmd-V1-service-impl.so \
+    vendor/oneplus/ovaltine/proprietary/odm/lib64/vendor.oplus.hardware.sendextcamcmd-V2-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.sendextcamcmd-V2-ndk.so \
     vendor/oneplus/ovaltine/proprietary/odm/lib64/vendor.oplus.hardware.touch-V1-ndk_platform.so:$(TARGET_COPY_OUT_ODM)/lib64/vendor.oplus.hardware.touch-V1-ndk_platform.so \
     vendor/oneplus/ovaltine/proprietary/odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_ODM)/vendor/etc/wifi/WCNSS_qcom_cfg.ini \
     vendor/oneplus/ovaltine/proprietary/odm/vendor/firmware/uff_jv.b00:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_jv.b00 \
@@ -1209,6 +1219,8 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/vendor/firmware/vpu20_1v_unsigned.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu20_1v_unsigned.mbn \
     vendor/oneplus/ovaltine/proprietary/vendor/firmware/vpu20_4v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu20_4v.mbn \
     vendor/oneplus/ovaltine/proprietary/vendor/firmware/vpu20_4v_unsigned.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu20_4v_unsigned.mbn \
+    vendor/oneplus/ovaltine/proprietary/vendor/lib64/android.hardware.biometrics.common-V1-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.biometrics.common-V1-ndk_platform.so \
+    vendor/oneplus/ovaltine/proprietary/vendor/lib64/android.hardware.biometrics.fingerprint-V1-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.biometrics.fingerprint-V1-ndk_platform.so \
     vendor/oneplus/ovaltine/proprietary/vendor/lib64/camera.device@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/camera.device@1.0-impl.so \
     vendor/oneplus/ovaltine/proprietary/vendor/lib64/camera/arcsoft_calibration_uw.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/arcsoft_calibration_uw.bin \
     vendor/oneplus/ovaltine/proprietary/vendor/lib64/camera/arcsoft_calibration_wt.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/arcsoft_calibration_wt.bin \
@@ -1438,11 +1450,14 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/vendor/lib64/vendor.oplus.hardware.cameraextension-V1-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.cameraextension-V1-ndk_platform.so \
     vendor/oneplus/ovaltine/proprietary/vendor/lib64/vendor.oplus.hardware.cammidasservice-V1-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.cammidasservice-V1-ndk_platform.so \
     vendor/oneplus/ovaltine/proprietary/vendor/lib64/vendor.oplus.hardware.cammidasservice@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.cammidasservice@1.0.so \
+    vendor/oneplus/ovaltine/proprietary/vendor/lib64/vendor.oplus.hardware.osense.client-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.osense.client-V1-ndk.so \
     vendor/oneplus/ovaltine/proprietary/vendor/lib64/vendor.oplus.hardware.osense.client-V1-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.osense.client-V1-ndk_platform.so \
+    vendor/oneplus/ovaltine/proprietary/vendor/lib64/vendor.oplus.hardware.sendextcamcmd-V2-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.oplus.hardware.sendextcamcmd-V2-ndk_platform.so \
     vendor/oneplus/ovaltine/proprietary/vendor/lib64/vendor.qti.hardware.camera.aon@1.0-service-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.camera.aon@1.0-service-impl.so \
     vendor/oneplus/ovaltine/proprietary/vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
 
 PRODUCT_PACKAGES += \
     manifest_oplus_cameraextension_aidl \
     manifest_oplus_cammidasservice_aidl \
-    manifest_oplus_fingerprint
+    manifest_oplus_fingerprint \
+    manifest_oplus_sendextcamcmd
