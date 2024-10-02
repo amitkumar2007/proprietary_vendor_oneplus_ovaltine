@@ -47,7 +47,6 @@
         "feature_flash_enable": true,
         "feature_fps_enable": true,
         "feature_rio_enable": true,
-        "feature_multicamera_enable": true,
         "its_fd_enable": false,
         "up_motor_in_configure": [
             "com.eric.soft",
@@ -281,9 +280,6 @@
             "2592x1196",
             "2560x1920"
         ],
-        "limitSizeListForCtsPhysical": [
-        4096, 3072
-        ],
         "limitSizeListForCts": [
             4096, 3072,
             4000, 3008,
@@ -298,7 +294,6 @@
             2304, 1728,
             2304, 1036,
             2160, 1080,
-            2772, 1240,
             1920, 1440,
             1920, 1080,
             1600, 1200,
@@ -359,7 +354,9 @@
     "com.tencent.mm": {
         "previewSizeForAPI1Width": 1920,
         "previewSizeForAPI1Height": 1080,
-        "app_enable_rio": true
+        "app_enable_rio": true,
+        "scan_zoom_value": 1.26,
+        "scan_activity_name": "com.tencent.mm.plugin.scanner.ui.BaseScanUI"
     },
     "com.tencent.qqmusic": {
         "previewSizeForAPI1Width": 1920,
@@ -539,9 +536,7 @@
             "1204x768",
             "864x480",
             "804x360"
-        ],
-        "limit_exposure_time_parameter":true,
-        "limit_physical_multi_resolution_size":true
+        ]
     },
     "com.tencent.mtt":{
         "previewSizeForAPI1Width": 1920,

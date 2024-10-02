@@ -12,10 +12,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/odm/etc/acdbdata/FTM/acdb_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/FTM/acdb_cal.acdb \
     vendor/oneplus/ovaltine/proprietary/odm/etc/acdbdata/FTM/workspaceFileXml.qwsp:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/FTM/workspaceFileXml.qwsp \
     vendor/oneplus/ovaltine/proprietary/odm/etc/acdbdata/acdb_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/acdb_cal.acdb \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/boe1024_rm692e5_cinema_eyeprotect_data.xml:$(TARGET_COPY_OUT_ODM)/etc/boe1024_rm692e5_cinema_eyeprotect_data.xml \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/boe1024_rm692e5_colorful_eyeprotect_data.xml:$(TARGET_COPY_OUT_ODM)/etc/boe1024_rm692e5_colorful_eyeprotect_data.xml \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/boe1024_rm692e5_eyeprotect_data.xml:$(TARGET_COPY_OUT_ODM)/etc/boe1024_rm692e5_eyeprotect_data.xml \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/boe1024_rm692e5_srgb_eyeprotect_data.xml:$(TARGET_COPY_OUT_ODM)/etc/boe1024_rm692e5_srgb_eyeprotect_data.xml \
     vendor/oneplus/ovaltine/proprietary/odm/etc/camera/CameraHWConfiguration.config:$(TARGET_COPY_OUT_ODM)/etc/camera/CameraHWConfiguration.config \
     vendor/oneplus/ovaltine/proprietary/odm/etc/camera/M_FaceAttribute_RGB_age_gender_1.7.1.model.hardcode:$(TARGET_COPY_OUT_ODM)/etc/camera/M_FaceAttribute_RGB_age_gender_1.7.1.model.hardcode \
     vendor/oneplus/ovaltine/proprietary/odm/etc/camera/anc/fusion_model:$(TARGET_COPY_OUT_ODM)/etc/camera/anc/fusion_model \
@@ -845,14 +841,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/bdwlang.b0c:$(TARGET_COPY_OUT_ODM)/etc/wifi/bdwlang.b0c \
     vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/bdwlang.b0e:$(TARGET_COPY_OUT_ODM)/etc/wifi/bdwlang.b0e \
     vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/bdwlang.elf:$(TARGET_COPY_OUT_ODM)/etc/wifi/bdwlang.elf \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/qca6490/bdwlan.b0a:$(TARGET_COPY_OUT_ODM)/etc/wifi/qca6490/bdwlan.b0a \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/qca6490/bdwlan.b0c:$(TARGET_COPY_OUT_ODM)/etc/wifi/qca6490/bdwlan.b0c \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/qca6490/bdwlan.b0e:$(TARGET_COPY_OUT_ODM)/etc/wifi/qca6490/bdwlan.b0e \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/qca6490/bdwlan.elf:$(TARGET_COPY_OUT_ODM)/etc/wifi/qca6490/bdwlan.elf \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/qca6490/bdwlang.b0a:$(TARGET_COPY_OUT_ODM)/etc/wifi/qca6490/bdwlang.b0a \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/qca6490/bdwlang.b0c:$(TARGET_COPY_OUT_ODM)/etc/wifi/qca6490/bdwlang.b0c \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/qca6490/bdwlang.b0e:$(TARGET_COPY_OUT_ODM)/etc/wifi/qca6490/bdwlang.b0e \
-    vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/qca6490/bdwlang.elf:$(TARGET_COPY_OUT_ODM)/etc/wifi/qca6490/bdwlang.elf \
     vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/regdb.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/regdb.bin \
     vendor/oneplus/ovaltine/proprietary/odm/firmware/tfa98xx.cnt:$(TARGET_COPY_OUT_ODM)/firmware/tfa98xx.cnt \
     vendor/oneplus/ovaltine/proprietary/odm/firmware/tp/21841/FW_S3910_BOE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/21841/FW_S3910_BOE.img \
@@ -1453,7 +1441,17 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
 
 PRODUCT_PACKAGES += \
-    manifest_oplus_cameraextension_aidl \
-    manifest_oplus_cammidasservice_aidl \
-    manifest_oplus_fingerprint \
-    manifest_oplus_sendextcamcmd
+    manifest_oplus_cameraextension_aidl.xml \
+    manifest_oplus_cammidasservice_aidl.xml \
+    manifest_oplus_fingerprint.xml \
+    manifest_oplus_sendextcamcmd.xml
+
+PRODUCT_PACKAGES += \
+    bdwlan_bdwlan_symlink \
+    bdwlan_bdwlan_symlink_1 \
+    bdwlan_bdwlan_symlink_2 \
+    bdwlan_bdwlan_symlink_3 \
+    bdwlang_bdwlang_symlink \
+    bdwlang_bdwlang_symlink_1 \
+    bdwlang_bdwlang_symlink_2 \
+    bdwlang_bdwlang_symlink_3
