@@ -840,6 +840,11 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/bdwlang.b0e:$(TARGET_COPY_OUT_ODM)/etc/wifi/bdwlang.b0e \
     vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/bdwlang.elf:$(TARGET_COPY_OUT_ODM)/etc/wifi/bdwlang.elf \
     vendor/oneplus/ovaltine/proprietary/odm/etc/wifi/regdb.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/regdb.bin \
+    vendor/oneplus/ovaltine/proprietary/odm/firmware/fastchg/21842/bms_heating_config.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/21842/bms_heating_config.txt \
+    vendor/oneplus/ovaltine/proprietary/odm/firmware/fastchg/21842/charging_hyper_mode_config.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/21842/charging_hyper_mode_config.txt \
+    vendor/oneplus/ovaltine/proprietary/odm/firmware/fastchg/21842/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/21842/charging_thermal_config_default.txt \
+    vendor/oneplus/ovaltine/proprietary/odm/firmware/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/charging_thermal_config_default.txt \
+    vendor/oneplus/ovaltine/proprietary/odm/firmware/fastchg/smart_chg_config_table.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/smart_chg_config_table.txt \
     vendor/oneplus/ovaltine/proprietary/odm/firmware/tfa98xx.cnt:$(TARGET_COPY_OUT_ODM)/firmware/tfa98xx.cnt \
     vendor/oneplus/ovaltine/proprietary/odm/firmware/tp/21841/FW_S3910_BOE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/21841/FW_S3910_BOE.img \
     vendor/oneplus/ovaltine/proprietary/odm/firmware/tp/21841/FW_S3910_BOE_FAE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/21841/FW_S3910_BOE_FAE.img \
