@@ -76,7 +76,7 @@
 
 {
   "Key": "NIGHT_SCENE_SENSOR_BAYER_PATTERN",
-  "Value": "6",
+  "Value": "7",
   "Comment": "0:RAW10_RGGB 1:RAW10_BGGR 2:RAW10_GRBG 3:RAW12_RGGB 4:RAW12_BGGR 5:RAW12_GRBG other:RAW10_GBRG"
 },
 

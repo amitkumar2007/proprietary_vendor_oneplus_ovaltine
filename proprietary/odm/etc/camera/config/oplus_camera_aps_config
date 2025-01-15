@@ -1921,5 +1921,19 @@
   "Count": "1",
   "Value": " 1 ",
   "Comment": "support manualISO and sensitivity compair"
+},
+
+{
+  "VendorTag": "com.ocs.camera.ipu.meishe.filter.support",
+  "Type": "Byte",
+  "Count": "1",
+  "Value": "1"
+},
+
+{
+   "VendorTag": "com.oplus.aps.params.isIntervalshot.threshold",
+   "Type": "Int32",
+   "Count": "1",
+   "Value": "50"
 }
 ]
