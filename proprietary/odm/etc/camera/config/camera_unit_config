@@ -235,7 +235,8 @@
     "com.oplus.sat.need.set.zoomratio":"1",
     "com.oplus.xpan.main.picturesize":"8000x3636",
     "com.oplus.rear.portrait.sat.fullbodysize": "4096x3072x2304x1728",
-    "com.oplus.rear.portrait.sat.halfbodysize": "4096x3072x2304x1728"
+    "com.oplus.rear.portrait.sat.halfbodysize": "4096x3072x2304x1728",
+    "com.oplus.camera.jni.version": "V002.000.000"
   },
 
   "fastvideo_mode_featureTable":{

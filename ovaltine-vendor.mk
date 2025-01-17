@@ -1334,8 +1334,6 @@ PRODUCT_PACKAGES += \
     libarcsoft_videoautozoom \
     libcalculator \
     libcalculator_htp \
-    libcdm_metrics_protos \
-    libcdm_protos \
     libcreatebin \
     libcustomer_halalgovisual \
     libcvface_api \
@@ -1344,6 +1342,7 @@ PRODUCT_PACKAGES += \
     libdualcam_video_optical_zoom \
     libeffect_custom \
     libexif-jpeg-aps \
+    libextendfile \
     libextensionlayer \
     libhwconfigurationutil \
     libhyperlapse \

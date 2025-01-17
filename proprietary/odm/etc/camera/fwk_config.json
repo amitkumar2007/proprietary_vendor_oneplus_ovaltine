@@ -361,7 +361,16 @@
         "previewSizeForAPI1Height": 1080,
         "app_enable_rio": true,
         "scan_zoom_value": 1.26,
-        "scan_activity_name": "com.tencent.mm.plugin.scanner.ui.BaseScanUI"
+        "scan_activity_name": "com.tencent.mm.plugin.scanner.ui.BaseScanUI",
+        "app_disable_fb_thirdparty_activity": [
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI00",
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI01",
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI02",
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI03",
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI04",
+            "com.tencent.mm.plugin.flash.FaceFlashUI",
+            "com.tencent.mm.plugin.flash.action.FaceFlashActionUI"
+        ]
     },
     "com.tencent.qqmusic": {
         "previewSizeForAPI1Width": 1920,
@@ -466,7 +475,29 @@
         "needlimitSizeForSurface": true,
         "limitWidthForSurface": 1920,
         "limitHeightForSurface": 1080,
-        "app_enable_rio": true
+        "app_enable_rio": true,
+        "app_enable_fb_activity": [
+            "com.whatsapp.voipcalling.VoipActivityV2"
+        ],
+        "app_disable_fb_activity": [
+            "com.whatsapp.camera.CameraActivity",
+            "com.whatsapp.qrcode.contactqr.ContactQrActivity",
+            "com.whatsapp.statuscomposer.ConsolidatedStatusComposerActivity"
+        ]
+    },
+    "com.discord": {
+        "app_enable_fb_activity": [
+            "com.discord.main.MainActivity"
+        ]
+    },
+    "com.microsoft.teams": {
+        "app_enable_fb_activity": [
+            "com.microsoft.skype.teams.views.activities.PreJoinActivity",
+            "com.microsoft.skype.teams.views.activities.InCallActivity"
+        ],
+        "app_disable_fb_activity": [
+            "com.microsoft.office.lens.lenscommon.ui.LensActivity"
+        ]
     },
     "com.tencent.wework": {
         "needLimitFpsForAPI1": false
