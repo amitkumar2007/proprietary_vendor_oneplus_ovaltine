@@ -1216,7 +1216,6 @@ PRODUCT_PACKAGES += \
     com.oplus.node.sstabrealt \
     com.oplus.node.videoenhance \
     com.oplus.stats.pdlib \
-    audio.primary.taro_odm \
     lib2DSlender \
     libAlgoInterface \
     libAlgoProcess \

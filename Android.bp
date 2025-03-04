@@ -6,7 +6,6 @@ soong_namespace {
     imports: [
         "hardware/oplus",
         "hardware/qcom-caf/sm8450",
-        "hardware/qcom-caf/sm8450/audio/agm/ipc/HwBinders/legacy",
         "vendor/oneplus/sm8450-common",
         "vendor/qcom/opensource/commonsys-intf/display",
     ],
@@ -8074,46 +8073,6 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     relative_install_path: "camera/components",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "audio.primary.taro_odm",
-    stem: "audio.primary.taro",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/hw/audio.primary.taro.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "liblog",
-                "libcutils",
-                "libaudioutils",
-                "libexpat",
-                "libhidlbase",
-                "libprocessgroup",
-                "libutils",
-                "libar-pal",
-                "libdiag",
-                "liblx-osal",
-                "vendor.qti.hardware.pal@1.0-impl_odm",
-                "vendor.qti.hardware.pal@1.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "hw",
     prefer: true,
     device_specific: true,
 }
