@@ -1202,7 +1202,6 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.sendextcamcmd-V2-ndk_platform \
     vendor.qti.hardware.camera.aon@1.0-service-impl \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
-    android.hardware.biometrics.common-V1-ndk_platform \
     com.qti.sensor.ovaltine_imx766 \
     com.qti.sensor.ovaltine_ov02b \
     com.qti.sensor.ovaltine_ov08d \
