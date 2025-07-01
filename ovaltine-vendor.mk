@@ -1197,6 +1197,7 @@ PRODUCT_PACKAGES += \
     libtfestriping \
     libthreadutils \
     libubifocus \
+    sensors.ssc \
     vendor.oplus.hardware.cameraextension-V1-ndk_platform \
     vendor.oplus.hardware.cammidasservice@1.0 \
     vendor.oplus.hardware.sendextcamcmd-V2-ndk_platform \
