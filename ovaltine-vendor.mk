@@ -1200,6 +1200,7 @@ PRODUCT_PACKAGES += \
     sensors.ssc \
     vendor.oplus.hardware.cameraextension-V1-ndk_platform \
     vendor.oplus.hardware.cammidasservice@1.0 \
+    vendor.oplus.hardware.performance-V1-ndk \
     vendor.oplus.hardware.sendextcamcmd-V2-ndk_platform \
     vendor.qti.hardware.camera.aon@1.0-service-impl \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
@@ -1373,10 +1374,9 @@ PRODUCT_PACKAGES += \
     libyuv2 \
     vendor.oplus.hardware.cameraextension-V1-service-impl \
     vendor.oplus.hardware.cammidasservice-V1-ndk_platform \
-    vendor.oplus.hardware.commondcs-V1-ndk_platform \
     vendor.oplus.hardware.engcamera@1.0 \
     vendor.oplus.hardware.extcamera@1.0 \
-    vendor.oplus.hardware.olc2-V1-ndk_platform \
+    vendor.oplus.hardware.olc2-V2-ndk \
     vendor.oplus.hardware.orms@1.0 \
     vendor.oplus.hardware.sendextcamcmd-V1-service-impl \
     vendor.oplus.hardware.sendextcamcmd-V2-ndk \
@@ -1416,7 +1416,7 @@ PRODUCT_PACKAGES += \
     libvdsuperphoto_skel \
     manifest_oplus_cameraextension_aidl.xml \
     manifest_oplus_cammidasservice_aidl.xml \
-    manifest_oplus_fingerprint.xml \
+    manifest_oplus_fingerprint_aidl_v2.xml \
     manifest_oplus_sendextcamcmd.xml \
     vendor.qti.camera.provider@2.7-service_64 \
     vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff \

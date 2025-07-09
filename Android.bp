@@ -94,7 +94,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libcamximageformatutils",
@@ -237,7 +237,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libcamximageformatutils",
@@ -702,7 +702,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libcamximageformatutils",
@@ -762,7 +762,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libcamximageformatutils",
@@ -885,7 +885,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libcamximageformatutils",
@@ -978,7 +978,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libcamximageformatutils",
@@ -1038,7 +1038,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libcamximageformatutils",
@@ -1099,7 +1099,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libchilog",
@@ -1189,7 +1189,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libcamximageformatutils",
@@ -1250,7 +1250,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libcamximageformatutils",
@@ -1507,7 +1507,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libcamximageformatutils",
@@ -1815,7 +1815,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libchilog",
@@ -5156,7 +5156,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libprotobuf-cpp-full-3.9.1-vendorcompat",
@@ -5559,7 +5559,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libcamxfdengine",
@@ -6138,7 +6138,7 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "vendor.oplus.hardware.cammidasservice-V1-ndk_platform",
                 "libmidasserviceintf_aidl",
                 "libdisplayconfig.qti",
@@ -7531,6 +7531,31 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libutils",
                 "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.oplus.hardware.performance-V1-ndk",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.oplus.hardware.performance-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -11562,7 +11587,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/libolc_vnd.so",
             ],
             shared_libs: [
-                "vendor.oplus.hardware.olc2-V1-ndk_platform",
+                "vendor.oplus.hardware.olc2-V2-ndk",
                 "libutils",
                 "liblog",
                 "libhidlbase",
@@ -12334,31 +12359,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.oplus.hardware.commondcs-V1-ndk_platform",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/vendor.oplus.hardware.commondcs-V1-ndk_platform.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.oplus.hardware.engcamera@1.0",
     owner: "oneplus",
     strip: {
@@ -12415,7 +12415,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.oplus.hardware.olc2-V1-ndk_platform",
+    name: "vendor.oplus.hardware.olc2-V2-ndk",
     owner: "oneplus",
     strip: {
         none: true,
@@ -12423,7 +12423,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/odm/lib64/vendor.oplus.hardware.olc2-V1-ndk_platform.so",
+                "proprietary/odm/lib64/vendor.oplus.hardware.olc2-V2-ndk.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -12869,9 +12869,9 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "manifest_oplus_fingerprint.xml",
+    name: "manifest_oplus_fingerprint_aidl_v2.xml",
     owner: "oneplus",
-    src: "proprietary/odm/etc/vintf/manifest/manifest_oplus_fingerprint.xml",
+    src: "proprietary/odm/etc/vintf/manifest/manifest_oplus_fingerprint_aidl_v2.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     device_specific: true,
@@ -12959,6 +12959,7 @@ cc_prebuilt_binary {
                 "proprietary/odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff",
             ],
             shared_libs: [
+                "libshims_aidl_fingerprint_v2.oplus",
                 "libdmabufheap",
                 "libQSEEComAPI",
                 "libion",
@@ -12967,19 +12968,21 @@ cc_prebuilt_binary {
                 "libhidlbase",
                 "libhidltransport",
                 "libcutils",
-                "libbinder_ndk",
                 "libutils",
-                "vendor.oplus.hardware.biometrics.fingerprint@2.1",
-                "android.hardware.biometrics.fingerprint@2.3",
-                "android.hardware.biometrics.fingerprint@2.2",
-                "android.hardware.biometrics.fingerprint@2.1",
-                "vendor.oplus.hardware.performance-V1-ndk_platform",
+                "libbinder_ndk",
+                "android.hardware.biometrics.fingerprint-V2-ndk",
+                "android.hardware.biometrics.common-V2-ndk",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.keymaster-V3-ndk",
+                "vendor.oplus.hardware.performance-V1-ndk",
                 "vendor.oplus.hardware.osense.client-V1-ndk",
                 "libosenseaidlhalclient",
                 "vendor.oplus.hardware.touch-V1-ndk",
-                "vendor.oplus.hardware.commondcs-V1-ndk_platform",
+                "vendor.oplus.hardware.commondcs-V1-ndk",
                 "libolc_vnd",
                 "libhardware",
+                "libsensorndkbridge",
+                "libtinyxml2",
                 "libc++",
                 "libc",
                 "libm",
