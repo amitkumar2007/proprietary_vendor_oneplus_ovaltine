@@ -1200,7 +1200,6 @@ PRODUCT_PACKAGES += \
     sensors.ssc \
     vendor.oplus.hardware.cameraextension-V1-ndk_platform \
     vendor.oplus.hardware.cammidasservice@1.0 \
-    vendor.oplus.hardware.performance-V1-ndk \
     vendor.oplus.hardware.sendextcamcmd-V2-ndk_platform \
     vendor.qti.hardware.camera.aon@1.0-service-impl \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
