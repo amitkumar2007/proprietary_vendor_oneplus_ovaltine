@@ -27,8 +27,8 @@ $(call add-radio-file-sha1-checked,radio/splash.img,8877705066051214763727acd252
 $(call add-radio-file-sha1-checked,radio/tz.img,2f31106e80bdb4390763a4156d23a8a56d2d7644)
 $(call add-radio-file-sha1-checked,radio/uefi.img,0eb844fb754bc65144c2acdebfe4a6535d595c85)
 $(call add-radio-file-sha1-checked,radio/uefisecapp.img,9f5834a7de8146bec6106e620d3cebd9e451aad5)
-$(call add-radio-file-sha1-checked,radio/xbl.img,53439943321c08a124216eed44268d1cd8b4a81d)
-$(call add-radio-file-sha1-checked,radio/xbl_config.img,8799bf81d139fa63a911bad147084d8aecf2859e)
+$(call add-radio-file-sha1-checked,radio/xbl.img,df04531acb9c7ac715f38ee9ec576521e309bfba)
+$(call add-radio-file-sha1-checked,radio/xbl_config.img,dc1aee7ced14445e4cad9a0ddb2634029302a91f)
 $(call add-radio-file-sha1-checked,radio/xbl_ramdump.img,bb0c7be223d46ab38db761cfc8a0910a8d9e399f)
 
 endif
